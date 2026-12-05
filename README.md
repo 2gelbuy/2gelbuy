@@ -6,7 +6,9 @@ I build agent skills, browser extensions and small local-first tools, mostly for
 - [google-yandex-2gis-local-seo-skill](https://github.com/2gelbuy/google-yandex-2gis-local-seo-skill): audits business listings on Google Business Profile, Yandex Business and 2GIS. On [skills.sh](https://skills.sh/2gelbuy/google-yandex-2gis-local-seo-skill), MIT.
 - [kz-marketing-skills](https://github.com/2gelbuy/kz-marketing-skills): four skills for selling in Kazakhstan, covering the Kaspi marketplace, map listings, advertising law, and search and social channels. Facts are dated and linked to official sources. MIT.
 
-Both install in one command for Claude Code and Grok Build (`grok plugin install 2gelbuy/<repo> --trust`).
+Both install in one command for Claude Code and Grok Build (`grok plugin install 2gelbuy/<repo> --trust`), and CI checks them against a clean Grok Build with:
+
+- [grok-skills-check](https://github.com/2gelbuy/grok-skills-check): a GitHub Action that installs a skills repo into a clean Grok Build and fails when a skill is not discovered or has no description of its own. Without a description, Grok quietly uses the first paragraph of the body, so the skill fires on the wrong requests.
 
 **Browser extensions**
 - [AyaMir](https://github.com/2gelbuy/ayamir): a local-first Pomodoro timer, task list and site blocker. No accounts, no cloud. MIT, [konabayev.com/ayamir](https://konabayev.com/ayamir).
