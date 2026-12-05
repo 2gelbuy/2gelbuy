@@ -9,6 +9,7 @@ I build agent skills, browser extensions and small local-first tools, mostly for
 Both install in one command for Claude Code and Grok Build (`grok plugin install 2gelbuy/<repo> --trust`), and CI checks them against a clean Grok Build with:
 
 - [grok-skills-check](https://github.com/2gelbuy/grok-skills-check): a GitHub Action that installs a skills repo into a clean Grok Build and fails on two things Grok accepts silently: a skill with no description (Grok uses the first paragraph of the body instead, so the skill fires on the wrong requests) and two skills with the same name.
+- [grok-ready](https://github.com/2gelbuy/grok-ready): a weekly report on which popular agent skill repos install cleanly in Grok Build, with the one-file fix for those that don't.
 
 **Browser extensions**
 - [AyaMir](https://github.com/2gelbuy/ayamir): a local-first Pomodoro timer, task list and site blocker. No accounts, no cloud. MIT, [konabayev.com/ayamir](https://konabayev.com/ayamir).
